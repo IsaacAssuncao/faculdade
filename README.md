@@ -1,31 +1,28 @@
 # Faculdade
 
-Trabalhos, listas e projetos das disciplinas, organizados por professor ou curso.
+Trabalhos separados pelo projeto, sem o nome do professor na pasta.
 
-## Disciplinas atuais
+## Projetos
 
-- **Anderson Fundamentos 3** — entrega da disciplina de fundamentos.
-- **Curso Python** — exercícios do curso.
-- **Kratz Redes 2** — redes de computadores: laboratório com Docker (DNS, DHCP, web e FTP), jogo de adivinhação, prática no Packet Tracer, prova e trabalho de sockets em Java.
-- **Pedro Valle POO** — trabalho de programação orientada a objetos em Java (veículos).
-- **Rovilson Arq 2** — arquitetura de computadores: aplicação em nuvem com fila, histograma e seminário de Kubernetes.
+| Pasta | O que é |
+| --- | --- |
+| `nexus-marketing` | DNS, DHCP, intranet e FTP em Docker |
+| `filaaed` | Fila de dúvidas com Python, Postgres e Docker |
+| `jogo-adivinhacao` | Cliente e servidor Java com sockets, threads e Docker |
+| `histograma` | Histograma sequencial e paralelo em C |
+| `sistema-academico` | Banco de dados de cursos, turmas e histórico |
+| `veiculos` | Herança e polimorfismo em Java |
+| `fibonacci-assembly` | Fibonacci em Assembly x86-64 |
 
-## Matérias passadas
+## Estudos
 
-- **Adriana** — requisitos de software.
-- **Angélica** — experimentos no Packet Tracer (os vídeos ficaram só no computador; o GitHub não aceita arquivos desse tamanho).
-- **Bercholina** — resumos.
-- **Isácio PBD** — banco de dados: exercícios, sistema acadêmico e sistema de votação.
-- **José Olímpio** — listas de exercícios.
-- **Luiz (Teologia)** — textos e respostas da disciplina.
-- **Rovilson Arq 1** — arquitetura, Fibonacci em assembly, GitHub Actions e projeto de clínica.
-- **Rovilson ED-1** — estrutura de dados: listas, pilha e calculadora.
-- **Xileno** — o PDF do livro Guidorizzi não entrou neste repositório.
+| Pasta | O que é |
+| --- | --- |
+| `estrutura-de-dados` | Pilha, fila, ponteiros e calculadora em C |
+| `listas-c` | Exercícios de vetores, strings e funções |
+| `exercicios-python` | Exercícios de Python |
+| `laboratorio-redes` | Práticas no Packet Tracer |
+| `arquitetura-de-computadores` | Kubernetes, microarquitetura e atividades |
+| `estudos` | Fundamentos, requisitos, banco de dados, teologia e resumos |
 
-## O que ficou de fora de propósito
-
-- Instaladores do Git e do GitHub Desktop (pasta `Git`).
-- Certificados e foto de perfil (pasta `Currículo`).
-- Vídeos `.mp4` dos experimentos de redes.
-- O PDF do livro *Guidorizzi Vol. 1*.
-- Executáveis e arquivos `.class` gerados na compilação.
+Os sistemas que já tinham repositório próprio continuam em [sistema-votacao](https://github.com/IsaacAssuncao/sistema-votacao) e [clinica-psicologia](https://github.com/IsaacAssuncao/clinica-psicologia).

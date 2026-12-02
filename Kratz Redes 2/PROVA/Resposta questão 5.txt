@@ -1,1 +1,0 @@
-Na configuração "8080:80", o número 8080 indica a porta que utilizamos para acessar o site pelo navegador no nosso computador. Já o número 80 corresponde à porta em que o Nginx funciona dentro do contêiner. Assim, o Docker faz a ligação entre essas duas portas, permitindo que a página criada seja exibida no navegador ao acessar localhost:8080.
