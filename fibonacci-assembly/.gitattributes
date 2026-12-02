@@ -1,0 +1,4 @@
+*.asm linguist-language=Assembly
+*.txt linguist-language=Assembly
+*.docx linguist-detectable=false
+*.mhtml linguist-detectable=false

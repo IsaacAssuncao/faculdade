@@ -1,5 +1,3 @@
-Aluno: Isaac Assunção Almeida
-
 Descrição do Projeto 
 
 O que é o sistema? 

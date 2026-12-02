@@ -7,9 +7,9 @@ Sequência de Fibonacci em Assembly x86-64 para Linux. O programa pede um N de 0
 No Linux:
 
 ```bash
-nasm -f elf64 -o fibonacci.o "codigo fibonacci assembly.txt"
+nasm -f elf64 -o fibonacci.o fibonacci.asm
 ld -o fibonacci fibonacci.o
 ./fibonacci
 ```
 
-Se o montador exigir a extensão `.asm`, renomeie o fonte antes do `nasm`. O relatório está em `relatorio tecnico fibonacci assembly.docx`.
+O relatório está em `relatorio tecnico fibonacci assembly.docx`.

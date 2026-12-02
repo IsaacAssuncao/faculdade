@@ -8,13 +8,13 @@ Os seis projetos que melhor representam o que eu faço estão na [página do Git
 
 | Pasta | O que é |
 | --- | --- |
-| `nexus-marketing` | DNS, DHCP, intranet e FTP em Docker |
-| `filaaed` | Fila de dúvidas com Python, Postgres e Docker |
-| `jogo-adivinhacao` | Cliente e servidor Java com sockets, threads e Docker |
-| `histograma` | Histograma sequencial e paralelo em C |
-| `sistema-academico` | Banco de dados de cursos, turmas e histórico |
-| `veiculos` | Herança e polimorfismo em Java |
-| `fibonacci-assembly` | Fibonacci em Assembly x86-64 |
+| [`nexus-marketing`](https://github.com/IsaacAssuncao/nexus-marketing) | DNS, DHCP, intranet e FTP em Docker |
+| [`filaaed`](https://github.com/IsaacAssuncao/filaaed) | Fila de dúvidas com Python, Postgres e Docker |
+| [`jogo-adivinhacao`](https://github.com/IsaacAssuncao/jogo-adivinhacao) | Cliente e servidor Java com sockets, threads e Docker |
+| [`histograma`](https://github.com/IsaacAssuncao/histograma) | Histograma sequencial e paralelo em C |
+| [`sistema-academico`](https://github.com/IsaacAssuncao/sistema-academico) | Banco de dados de cursos, turmas e histórico |
+| [`veiculos`](https://github.com/IsaacAssuncao/veiculos) | Herança e polimorfismo em Java |
+| [`fibonacci-assembly`](https://github.com/IsaacAssuncao/fibonacci-assembly) | Fibonacci em Assembly x86-64 |
 | `pagina-docker` | Página HTML servida pelo Nginx em Docker |
 
 ## Estudos
