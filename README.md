@@ -13,6 +13,7 @@ Trabalhos separados pelo projeto, sem o nome do professor na pasta.
 | `sistema-academico` | Banco de dados de cursos, turmas e histórico |
 | `veiculos` | Herança e polimorfismo em Java |
 | `fibonacci-assembly` | Fibonacci em Assembly x86-64 |
+| `pagina-docker` | Página HTML servida pelo Nginx em Docker |
 
 ## Estudos
 
