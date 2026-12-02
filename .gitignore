@@ -1,0 +1,24 @@
+# Instaladores, não são trabalhos
+Git/
+
+# Documentos pessoais (certificados e foto)
+Currículo/
+
+# Vídeos acima do limite prático do GitHub (100 MB por arquivo)
+*.mp4
+
+# Livro didático, não é trabalho autoral
+Matérias passadas/Xileno/GuidorizziVol1.pdf
+
+# Binários gerados
+*.exe
+*.class
+*.o
+output/
+
+# Sistema e editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.log

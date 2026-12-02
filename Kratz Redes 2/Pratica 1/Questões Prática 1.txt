@@ -1,0 +1,52 @@
+Questões Prática 1
+
+Questão 1
+
+A Camada Física é responsável por transmitir os bits pelo meio físico, como cabos e fibras ópticas. Já a Camada de Enlace organiza esses bits em quadros e utiliza os endereços MAC para realizar a comunicação entre dispositivos da mesma rede.
+
+Questão 2
+
+a) Cabo UTP: Camada Física
+b) Endereço MAC: Camada de Enlace
+c) Fibra óptica: Camada Física
+d) Quadro Ethernet: Camada de Enlace
+e) Conector RJ-45: Camada Física
+f) Switch Ethernet: Camada de Enlace
+
+Questão 3
+
+a) O switch aprenderá que o endereço MAC AA:AA:AA:AA:AA:AA está conectado à porta Fa0/3.
+
+b) Como ele ainda não conhece o endereço MAC de destino, ele enviará o quadro pelas outras portas da mesma VLAN, com exceção da porta Fa0/3.
+
+c) Quando B responder, o switch aprenderá o endereço MAC de B e descobrirá em qual porta ele está conectado. Assim, nas próximas comunicações, poderá enviar os quadros diretamente para essa porta.
+
+Questão 4
+
+O switch deverá encaminhar o quadro pela porta Fa0/4.
+
+Isso acontece porque o endereço BBBB.BBBB.BBBB está registrado na tabela MAC como pertencente à porta Fa0/4.
+
+Questão 5
+
+a) Existem 8 domínios de colisão, pois cada computador está conectado a uma porta diferente do switch.
+
+b) Existe 1 domínio de broadcast, porque todos os computadores estão na mesma VLAN.
+
+c) Se o switch fosse substituído por um hub, haveria apenas 1 domínio de colisão e 1 domínio de broadcast. No hub, todos os dispositivos compartilham o mesmo meio de comunicação.
+
+Questão 6
+
+Mesmo sabendo o IP do computador B, o computador A precisa descobrir seu endereço MAC porque a comunicação dentro da rede Ethernet utiliza o endereço MAC para entregar os quadros.
+
+Para descobrir esse endereço, o computador A utiliza o protocolo ARP. Ele verifica qual endereço MAC está associado ao IP 192.168.10.20. O computador B responde informando seu MAC, que é BB:BB:BB:BB:BB:BB. A partir disso, A consegue enviar o quadro corretamente para B.
+
+Questão 7
+
+a) DYNAMIC significa que o endereço MAC foi aprendido automaticamente pelo switch.
+
+b) O switch aprende esses endereços observando o endereço MAC de origem dos quadros que recebe. Assim, ele identifica em qual porta cada dispositivo está conectado.
+
+c) O dispositivo 0003.cccc.3333 está conectado à porta Fa0/5.
+
+d) Se a tabela dinâmica for apagada, o switch perderá essas informações temporariamente. Conforme novos quadros forem recebidos, ele aprenderá novamente os endereços MAC e suas respectivas portas.
