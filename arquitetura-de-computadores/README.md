@@ -5,6 +5,6 @@ Materiais de arquitetura que não são um sistema à parte. Os projetos com cód
 | Pasta | Conteúdo |
 | --- | --- |
 | `seminario-kubernetes` | Seminário de Kubernetes |
-| `entrega-micro` | Entrega sobre microarquitetura |
-| `atividades` | Atividade dos capítulos 1, 2 e 3 |
-| `github-actions` | Exercício de pipeline. O `workflow.yml` não fica em `.github/workflows`, então o GitHub não tenta executá-lo |
+| `entrega-micro` | Relatório de microarquitetura |
+| `atividades` | Capítulos 1, 2 e 3 |
+| `github-actions` | Exemplo de pipeline. O `workflow.yml` não fica em `.github/workflows`, então o GitHub não tenta executá-lo |
