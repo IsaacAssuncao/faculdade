@@ -1,6 +1,8 @@
 # Faculdade
 
-Trabalhos separados pelo projeto, sem o nome do professor na pasta.
+Arquivo dos trabalhos da graduação, separados por projeto.
+
+Os seis projetos que melhor representam o que eu faço estão na [página do GitHub](https://github.com/IsaacAssuncao). Este repositório guarda o conjunto, incluindo listas e relatórios.
 
 ## Projetos
 
